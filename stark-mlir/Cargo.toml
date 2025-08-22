@@ -1,0 +1,15 @@
+[package]
+name = "stark-mlir"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+melior = "0.25.0"
+
+[profile.release]
+opt-level = 3      # "3" for max optimization, "z" for code size, "s" for size
+lto = true            # Link-Time Optimization
+codegen-units = 1     # Better optimization across the crate
+debug = false         # No debug info
+panic = "abort"       # Faster panics, less runtime overhead
+incremental = false   # Disable incremental compilation
