@@ -1,4 +1,12 @@
 ✔ BLAKE3 implementation @done(25-08-23 19:19)
+☐ replace rand::rng() with cryptographic rng
+☐ FRI: merkletrees over the trace 
+  ☐ Each row of the trace becomes a leaf
+  ☐ For FRI rounds, hash the folded values into new Merkle trees
+  ☐ The verifier only needs the root at each FRI round
+☐ replace i32 in finitefield arithmetics with i64 to prevent overflowing
+☐ LowDegreeTesting: Use deterministic sampling via Fiat-Shamir (hash of trace commitments)
+☐ goldilocks prime field for efficiency on cpu
 ☐ merkle trees instead of linear folding in FRI
 ☐ kerberos AS-REQ plugin or SSPI-API
 ☐ passwordless and secretless windows authentication
