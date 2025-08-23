@@ -1,4 +1,4 @@
-☐ BLAKE3 implementation
+✔ BLAKE3 implementation @done(25-08-23 19:19)
 ☐ merkle trees instead of linear folding in FRI
 ☐ kerberos AS-REQ plugin or SSPI-API
 ☐ passwordless and secretless windows authentication

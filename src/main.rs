@@ -5,8 +5,10 @@ mod utils;
 
 use air::{AirSpec, QuadraticAir, FibonacciAir};
 use proof::verify_stark_proof_with_air;
+use utils::hash;
 
 fn main() {
+    hash();
     println!("=== STARK with AIR Demo ===\n");
     
     let prime_modulus = 97;
