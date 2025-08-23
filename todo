@@ -1,0 +1,6 @@
+☐ BLAKE3 implementation
+☐ merkle trees instead of linear folding in FRI
+☐ kerberos AS-REQ plugin or SSPI-API
+☐ passwordless and secretless windows authentication
+☐ eliminate NTLM and LSASS
+☐ worlds first ZKP based IAM and authentication for windows and active directory
